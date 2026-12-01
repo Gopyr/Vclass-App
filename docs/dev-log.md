@@ -1,0 +1,1 @@
+- 2026-12-02 feat: expose toggle in settings
